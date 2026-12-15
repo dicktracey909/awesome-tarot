@@ -31,6 +31,7 @@ Tarot is used today mainly for reflection, journaling, creative prompts and ente
 Structured card data you can load into an app, a spreadsheet or a model.
 
 - [Taro's Tarot Card Data](https://tarostarot.com/tarot-card-data) - All 78 cards as JSON or CSV: names, numbers, suits, eight keywords each, upright and reversed meanings, yes or no answers, elements and astrology, with a public-domain image of each card. CC BY 4.0, also on [GitHub](https://github.com/TaroSchenker/tarot-card-data) and [Hugging Face](https://huggingface.co/datasets/tarostarot/tarot-card-data).
+- [What People Ask Tarot](https://tarostarot.com/what-people-ask-tarot) - Open dataset of 34,212 saved tarot reading questions categorised by topic and spread, with methodology and downloadable CSV under CC BY 4.0.
 - [corpora: tarot_interpretations.json](https://github.com/dariusk/corpora/blob/master/data/divination/tarot_interpretations.json) - The 78 cards with keywords, fortune-telling lines and light and shadow meanings, from Mark McElroy's A Guide to Tarot Meanings. Part of Darius Kazemi's collection of small corpora for bots and generative projects.
 - [tarot-json](https://github.com/metabismuth/tarot-json) - JSON list of the 78 cards (name, number, arcana, suit) with matching 350 x 600 pixel scans of the Rider-Waite-Smith deck. MIT licence.
 - [Arcana Land Specifications](https://github.com/arcanaland/specifications) - Open specifications for digital tarot decks (card identifiers, a TOML manifest, image formats) and for card meanings and correspondences. CC BY 4.0.
@@ -41,7 +42,7 @@ Structured card data you can load into an app, a spreadsheet or a model.
 
 HTTP APIs that return card data as JSON.
 
-- [Taro's Tarot Card API](https://tarostarot.com/tarot-card-data#api) - Free GET endpoints with no key: all cards filtered by arcana, suit, element or yes or no answer, one card by id, or a random card upright or reversed. Answers requests from any website; the OpenAPI description is in the GitHub repository.
+- [Taro's Tarot Card API](https://tarostarot.com/tarot-card-data#api) - Free GET endpoints with no key: all cards filtered by arcana, suit, element or yes or no answer, one card by id, or a random card upright or reversed. Answers requests from any website; the OpenAPI description is in the GitHub repository. Also offers a hosted Streamable HTTP MCP server (`https://tarostarot.com/api/tarot-card-data/mcp`) and zero-dependency local stdio MCP server (`node mcp/server.mjs`).
 - [Tarot Card API](https://github.com/ekelen/tarot-api) - REST API (JavaScript) with meanings parsed from Waite's The Pictorial Key to the Tarot, hosted at tarotapi.dev with an OpenAPI 3 description. Last code change in 2023; the hosted API still answers.
 - [Tarot API](https://github.com/LindseyB/tarot-api) - Small Ruby API hosted at tarot-api.com that returns every card, or one card by suit and rank, with upright and reversed keywords, element and signs. MIT licence.
 - [tarotcardapi](https://github.com/krates98/tarotcardapi) - Node.js and Express API to run on your own server, with a random-card endpoint, a written description for each card and card images.
