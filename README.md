@@ -118,6 +118,7 @@ Browser tools for drawing cards and getting a reading. Clone sites that copy eac
 - [Tarot Birth Card Calculator](https://tarostarot.com/tarot-birth-card-calculator) - Finds your Major Arcana birth cards (personality card and soul card) from your birthday.
 - [What Tarot Card Are You?](https://tarostarot.com/what-tarot-card-are-you) - Eight-question quiz that matches your personality with a Major Arcana card.
 - [Tarot Chat](https://tarostarot.com/tarot-chat) - Taro's Tarot text chat about a question, with cards drawn during the conversation and a choice of six reader voices. Free to start; longer use needs a paid plan.
+- [Free Psychic Reading](https://www.free-psychic-reading.app/) - A self-guided three-card Major Arcana reading for the present, a blind spot, and a next step. It is entertainment, not a live psychic or a prediction.
 
 ## History and Historical Texts
 
