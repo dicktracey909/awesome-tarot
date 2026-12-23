@@ -118,7 +118,7 @@ Browser tools for drawing cards and getting a reading. Clone sites that copy eac
 - [Tarot Birth Card Calculator](https://tarostarot.com/tarot-birth-card-calculator) - Finds your Major Arcana birth cards (personality card and soul card) from your birthday.
 - [What Tarot Card Are You?](https://tarostarot.com/what-tarot-card-are-you) - Eight-question quiz that matches your personality with a Major Arcana card.
 - [Tarot Chat](https://tarostarot.com/tarot-chat) - Taro's Tarot text chat about a question, with cards drawn during the conversation and a choice of six reader voices. Free to start; longer use needs a paid plan.
-- [Yes or No Tarot](https://z-ax.com/tarot/yes-no-tarot/) - Draws one card from the 78-card deck, reversals included, for a yes or no question and shows a yes, no or unclear leaning with the card's meaning. Free, no account.
+- [Yes or No Tarot](https://z-ax.com/tarot/yes-no-tarot/) - Draws one card from the 78-card deck, reversals included, for a yes or no question and shows a yes or no leaning with the card's meaning. Free, no account.
 
 ## History and Historical Texts
 
