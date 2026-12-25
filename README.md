@@ -46,6 +46,7 @@ HTTP APIs that return card data as JSON.
 - [Tarot Card API](https://github.com/ekelen/tarot-api) - REST API (JavaScript) with meanings parsed from Waite's The Pictorial Key to the Tarot, hosted at tarotapi.dev with an OpenAPI 3 description. Last code change in 2023; the hosted API still answers.
 - [Tarot API](https://github.com/LindseyB/tarot-api) - Small Ruby API hosted at tarot-api.com that returns every card, or one card by suit and rank, with upright and reversed keywords, element and signs. MIT licence.
 - [tarotcardapi](https://github.com/krates98/tarotcardapi) - Node.js and Express API to run on your own server, with a random-card endpoint, a written description for each card and card images.
+- [tarot-mcp-server](https://github.com/mazycc/tarot-mcp-server) - Open-source MCP server (JavaScript) providing a 78-card Rider-Waite factual dataset, upright and reversed meanings, and deterministic card draws for Claude, Cursor and other AI assistants. MIT licence.
 
 ## Libraries, Packages and Widgets
 
