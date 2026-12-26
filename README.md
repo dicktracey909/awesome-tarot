@@ -161,6 +161,7 @@ Other divination systems that tarot readers and tarot apps often cover.
 
 - [Taro's Tarot Chinese Zodiac Compatibility](https://tarostarot.com/chinese-zodiac-compatibility) - Checks the compatibility of two Chinese zodiac animal signs. A [Chinese zodiac calculator](https://tarostarot.com/chinese-zodiac-calculator) finds your sign from your birth year.
 - [Taro's Tarot Sun-Moon Combinations](https://tarostarot.com/sun-moon) - 144 profiles, one for each pairing of Sun sign and Moon sign.
+- [Girlstrology](https://girlstrology.com/) - Seven free Western relationship-astrology calculators, including [synastry](https://girlstrology.com/synastry-chart-calculator), [Venus sign](https://girlstrology.com/venus-sign-calculator), [7th house](https://girlstrology.com/7th-house-calculator), [Juno](https://girlstrology.com/juno-sign-calculator), and [composite charts](https://girlstrology.com/composite-chart-calculator), plus placement guides, for reflection and entertainment. No signup; the synastry calculator works without a partner's birth time, and longer personalised reports are optional and paid.
 
 ### Cartomancy and Oracle Cards
 
