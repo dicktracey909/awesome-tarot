@@ -118,6 +118,7 @@ Browser tools for drawing cards and getting a reading. Clone sites that copy eac
 - [Tarot Birth Card Calculator](https://tarostarot.com/tarot-birth-card-calculator) - Finds your Major Arcana birth cards (personality card and soul card) from your birthday.
 - [What Tarot Card Are You?](https://tarostarot.com/what-tarot-card-are-you) - Eight-question quiz that matches your personality with a Major Arcana card.
 - [Tarot Chat](https://tarostarot.com/tarot-chat) - Taro's Tarot text chat about a question, with cards drawn during the conversation and a choice of six reader voices. Free to start; longer use needs a paid plan.
+- [Starhall Tarot](https://starhalltarot.com) - Bilingual (English and Traditional Chinese) 1909 Rider-Waite-Smith tarot platform with instant yes or no draws, a 3,003-pair card combination calculator, a 2027 birth-card calculator, and a zero-auth Streamable HTTP MCP server. Free first reading without an account and three free daily readings with a free account; an optional paid tier is currently on waitlist.
 
 ## History and Historical Texts
 
