@@ -34,7 +34,7 @@ Structured card data you can load into an app, a spreadsheet or a model.
 - [What People Ask Tarot](https://tarostarot.com/what-people-ask-tarot) - Open dataset of 34,212 saved tarot reading questions categorised by topic and spread, with methodology and downloadable CSV under CC BY 4.0.
 - [corpora: tarot_interpretations.json](https://github.com/dariusk/corpora/blob/master/data/divination/tarot_interpretations.json) - The 78 cards with keywords, fortune-telling lines and light and shadow meanings, from Mark McElroy's A Guide to Tarot Meanings. Part of Darius Kazemi's collection of small corpora for bots and generative projects.
 - [tarot-json](https://github.com/metabismuth/tarot-json) - JSON list of the 78 cards (name, number, arcana, suit) with matching 350 x 600 pixel scans of the Rider-Waite-Smith deck. MIT licence.
-- [Arcana Land Specifications](https://github.com/arcanaland/specifications) - Open specifications for digital tarot decks (card identifiers, a TOML manifest, image formats) and for card meanings and correspondences. CC BY 4.0.
+- [Arcana Land](https://decks.arcana.land) - Database of modern tarot decks and an open data format (card identifiers, a TOML manifest, image formats) for card meanings and commentaries. CC BY 4.0 and CC0 1.0.
 - [Dendory/tarot](https://huggingface.co/datasets/Dendory/tarot) - 5,770 three-card readings generated with ChatGPT, as a CSV for training small language models, with the scripts used to make and train on it. MIT licence.
 - [Unicode Playing Cards chart](https://www.unicode.org/charts/PDF/U1F0A0.pdf) - Official code chart for the Playing Cards block, which includes the Fool and the 21 tarot trumps (U+1F0E0 to U+1F0F5) and a knight for each suit.
 
